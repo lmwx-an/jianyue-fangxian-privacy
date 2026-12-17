@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>《简约防线》隐私政策</title>
+  <meta name="description" content="《简约防线》隐私政策：离线单机、本地存档、无自建账号，并说明 TapSDK 可能处理的信息。">
+  <link rel="canonical" href="https://lmwx-an.github.io/jianyue-fangxian-privacy/privacy.html">
+  <style>
+    :root {
+      --ink: #1f2933;
+      --muted: #5b6673;
+      --line: #d9e0e8;
+      --paper: #ffffff;
+      --bg: #f3f6f9;
+      --accent: #145c46;
+      --accent-soft: #e7f3ee;
+      --warn: #7a4b00;
+      --warn-bg: #fff6df;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      font-size: 16px;
+      line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    .hero {
+      background: linear-gradient(135deg, #0f3f32 0%, #145c46 58%, #1d7358 100%);
+      color: #fff;
+      padding: 44px 20px 38px;
+    }
+    .hero-inner, .page { max-width: 900px; margin: 0 auto; }
+    .eyebrow {
+      margin: 0 0 8px;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      opacity: 0.82;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(26px, 5vw, 38px);
+      line-height: 1.3;
+      font-weight: 700;
+    }
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+    .meta span + span::before { content: " · "; opacity: 0.65; }
+    .page { padding: 26px 20px 56px; }
+    .summary {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-left: 5px solid var(--accent);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin: 0 0 22px;
+      box-shadow: 0 4px 16px rgba(24, 48, 42, 0.04);
+    }
+    .summary strong { color: var(--accent); }
+    .toc {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin: 0 0 22px;
+    }
+    .toc h2 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      border: 0;
+      padding: 0;
+    }
+    .toc ol {
+      margin: 0;
+      padding-left: 1.35em;
+      columns: 2;
+      column-gap: 28px;
+      font-size: 14px;
+      line-height: 1.9;
+    }
+    main section {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 22px 24px;
+      margin: 0 0 18px;
+      box-shadow: 0 4px 16px rgba(24, 48, 42, 0.03);
+    }
+    h2 {
+      margin: 0 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+      font-size: 21px;
+      line-height: 1.4;
+      color: #123b2f;
+    }
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 17px;
+      color: #1b4b3d;
+    }
+    p { margin: 9px 0; }
+    ul, ol { margin: 8px 0; padding-left: 1.45em; }
+    li + li { margin-top: 5px; }
+    .note {
+      margin: 14px 0 4px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: #143f33;
+      font-size: 15px;
+    }
+    .notice {
+      margin: 14px 0 4px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      background: var(--warn-bg);
+      color: var(--warn);
+      font-size: 15px;
+    }
+    .table-wrap { overflow-x: auto; margin: 12px 0 6px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      line-height: 1.75;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 9px 11px;
+      text-align: left;
+      vertical-align: top;
+      overflow-wrap: anywhere;
+    }
+    th { background: #eef4f1; color: #173f33; font-weight: 600; }
+    code {
+      padding: 1px 5px;
+      background: #eef2f6;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.92em;
+    }
+    .contact dl {
+      display: grid;
+      grid-template-columns: 108px 1fr;
+      gap: 8px 16px;
+      margin: 12px 0 0;
+    }
+    .contact dt { color: var(--muted); }
+    .contact dd { margin: 0; overflow-wrap: anywhere; }
+    footer {
+      padding: 8px 20px 40px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      .hero { padding: 32px 18px 28px; }
+      .page { padding: 18px 14px 40px; }
+      main section { padding: 18px 16px; }
+      .toc ol { columns: 1; }
+      .contact dl { grid-template-columns: 1fr; gap: 2px; }
+      .contact dd { margin-bottom: 8px; }
+    }
+    @media print {
+      body { background: #fff; font-size: 12px; }
+      .hero { background: #fff; color: #000; padding: 0 0 16px; border-bottom: 2px solid #000; }
+      .page { padding: 12px 0 0; }
+      section, .summary, .toc { border: 0; box-shadow: none; padding: 0; margin-bottom: 14px; page-break-inside: avoid; }
+      h2 { page-break-after: avoid; }
+      a { color: #000; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">SIMPLE DEFENSE LINE · PRIVACY POLICY</p>
+      <h1>《简约防线》隐私政策</h1>
+      <p class="meta">
+        <span>适用应用：简约防线</span>
+        <span>更新日期：2026年12月17日</span>
+        <span>生效日期：2026年12月17日</span>
+      </p>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="summary">
+      <strong>简要说明：</strong>《简约防线》是一款离线单机策略塔防游戏。核心游戏内容不要求注册账号，游戏存档、科技进度、成就记录与设置保存在您的设备本地，我们不会将该等本地数据上传至服务器。若您通过 TapTap 渠道使用 TapTap 登录、合规认证（实名认证与防沉迷）或正版验证等功能，TapSDK 将按其隐私政策及本政策第 3 节说明处理必要信息。除 TapSDK 外，本应用未接入广告、统计分析、支付或推送类第三方 SDK。
+    </div>
+
+    <nav class="toc" aria-label="目录">
+      <h2>目录</h2>
+      <ol>
+        <li><a href="#s1">我们如何收集和使用您的个人信息</a></li>
+        <li><a href="#s2">我们如何保存您的个人信息</a></li>
+        <li><a href="#s3">TapSDK 与第三方 SDK 说明</a></li>
+        <li><a href="#s4">设备权限调用情况</a></li>
+        <li><a href="#s5">我们如何使用 Cookies 及同类技术</a></li>
+        <li><a href="#s6">我们如何共享、转让、公开披露个人信息</a></li>
+        <li><a href="#s7">我们如何保护您的个人信息</a></li>
+        <li><a href="#s8">您如何管理您的个人信息</a></li>
+        <li><a href="#s9">我们如何处理未成年人的个人信息</a></li>
+        <li><a href="#s10">本政策如何更新及如何联系我们</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <section id="s1">
+        <h2>一、我们如何收集和使用您的个人信息</h2>
+        <p>姚宏祥系移动应用程序“简约防线”（包名：<code>com.luoqianyu.jianyuefangxian</code>，以下简称“本应用”或“简约防线”）的开发者及运营者。我们重视保护您的个人信息和隐私，并遵循合法、正当、必要和诚信原则处理个人信息。</p>
+
+        <h3>1. 本地游戏数据</h3>
+        <p>当您使用简约防线时，应用会在您的设备本地保存以下数据，用于实现游戏基础功能、恢复游戏进度和保留您的设置：</p>
+        <ul>
+          <li>游戏存档、关卡进度与局内存档；</li>
+          <li>科技点、科技解锁进度与相关游戏记录；</li>
+          <li>成就记录；</li>
+          <li>音量、画面、操作偏好等设置选项。</li>
+        </ul>
+        <p>上述数据保存在设备上的应用私有目录及系统应用偏好设置中，仅用于在本机运行游戏。我们不会将上述本地数据上传至我们的服务器，也不会提供给其他第三方。您可以在设备系统设置中清除本应用数据或卸载本应用，删除上述全部本地数据。</p>
+
+        <h3>2. 账号、充值与其他功能</h3>
+        <p>本应用不提供自建账号注册、密码登录、充值消费、在线排行、聊天或好友社交功能。除本政策第 3 节所述的 TapSDK 渠道服务外，我们不会主动收集您的手机号码、账号密码、姓名、身份证件号码、支付信息、通讯录、相册、麦克风或相机内容。</p>
+
+        <h3>3. TapSDK 与 TapTap 渠道服务</h3>
+        <p>如您通过 TapTap 渠道下载、启动或使用 TapTap 登录、合规认证（实名认证与防沉迷）、正版验证等功能，本应用可能接入由<strong>易玩（上海）网络科技有限公司</strong>提供的 <strong>TapSDK</strong>。具体功能以您使用的应用版本和渠道能力为准。</p>
+        <ul>
+          <li><strong>使用目的：</strong>TapTap 登录、合规认证（实名认证与防沉迷）、正版验证、设备兼容及故障排查等。</li>
+          <li><strong>可能处理的信息：</strong>设备型号、设备版本、系统版本、设备 CPU 与内存信息、Android ID、网络状态、WiFi 信息、IP 地址、软件安装列表或指定应用信息（用于判断 TapTap 客户端是否可用于快速认证或正版验证）、设备传感器信息（用于兼容与安全风控）以及必要的网络请求和运行日志。</li>
+          <li><strong>实名认证与防沉迷：</strong>在使用相关功能时，可能由您填写或经授权使用 TapTap 已实名信息完成认证，处理真实姓名、身份证件号码以及实名核验结果、成年或未成年状态、可玩时段与时长等合规结果。姓名和身份证件号码由 TapSDK 合规认证服务处理，游戏仅根据合规结果决定是否开放对应玩法，不用于建立游戏账号或公开展示。</li>
+          <li><strong>初始化时机：</strong>本应用不会在您同意本政策前主动初始化 TapSDK；相关功能按需在您使用 TapTap 渠道服务或触发合规检查时调用。</li>
+        </ul>
+        <p>TapSDK 的隐私政策请查阅：<a href="https://developer.taptap.cn/docs/v2/sdk/start/agreement/" target="_blank" rel="noopener noreferrer">https://developer.taptap.cn/docs/v2/sdk/start/agreement/</a>。TapTap 客户端及 TapTap 平台还可能依据其自身规则独立处理账号、下载、启动及支付等信息，具体适用 TapTap 平台隐私政策。</p>
+
+        <h3>4. 统计、广告与推送</h3>
+        <p>除上述 TapSDK 外，本应用未接入广告投放、第三方统计分析、崩溃上报、支付、推送等 SDK，不进行用户画像、个性化推荐或广告投放。</p>
+
+        <h3>5. 依法无需取得同意的情形</h3>
+        <p>根据相关法律法规及国家标准，在下列情形中，我们可能会处理您的相关个人信息而无需事先征得您的授权同意：</p>
+        <ol>
+          <li>与我们履行法律法规规定的义务相关的；</li>
+          <li>与国家安全、国防安全直接相关的；</li>
+          <li>与公共安全、公共卫生、重大公共利益直接相关的；</li>
+          <li>与刑事侦查、起诉、审判和判决执行等直接相关的；</li>
+          <li>出于维护个人信息主体或其他个人的生命、财产等重大合法权益但又很难得到本人授权同意的；</li>
+          <li>所涉及的个人信息是个人信息主体或监护人自行向社会公众公开的；</li>
+          <li>根据个人信息主体要求签订和履行合同所必需的；</li>
+          <li>从合法公开披露的信息中收集个人信息的，如合法的新闻报道、政府信息公开等渠道；</li>
+          <li>维护所提供产品或服务的安全稳定运行所必需的，如发现、处置产品或服务的故障。</li>
+        </ol>
+      </section>
+
+      <section id="s2">
+        <h2>二、我们如何保存您的个人信息</h2>
+        <p>本应用的核心游戏数据（存档、科技进度、成就与设置）仅保存在您的设备本地。您清除应用数据或卸载本应用后，上述本地数据将被删除，我们无法恢复。</p>
+        <p>本应用未建设用于存储玩家个人信息的服务器，不会在服务器保存您的游戏存档或实名信息。若您使用 TapSDK 相关功能，TapSDK 对相关信息的保存期限、存储地点及跨境传输安排适用其隐私政策；我们建议您在启用相关功能前阅读其隐私政策。</p>
+        <p>如未来因业务需要改变信息存储方式，我们将依法告知您并按照本政策及法律法规要求处理。</p>
+      </section>
+
+      <section id="s3">
+        <h2>三、TapSDK 与第三方 SDK 说明</h2>
+        <p>为实现 TapTap 渠道的登录、合规认证、防沉迷及正版验证等功能，本应用可能接入以下第三方 SDK：</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>SDK 名称</th>
+                <th>运营方</th>
+                <th>使用目的</th>
+                <th>可能处理的信息类型</th>
+                <th>隐私政策</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>TapSDK</td>
+                <td>易玩（上海）网络科技有限公司</td>
+                <td>TapTap 登录、合规认证（实名认证与防沉迷）、正版验证、设备兼容与故障排查</td>
+                <td>设备型号、系统版本、设备 CPU 与内存信息、Android ID、网络状态、WiFi 信息、IP 地址、软件安装列表或指定应用信息、设备传感器信息、网络请求与运行日志；实名认证时可能处理姓名、身份证件号码及实名核验结果</td>
+                <td><a href="https://developer.taptap.cn/docs/v2/sdk/start/agreement/" target="_blank" rel="noopener noreferrer">TapSDK 隐私政策</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note">
+          TapSDK 可能收集的个人信息及权限取决于您使用的具体功能与版本。若部分版本未启用某项 TapSDK 能力，则对应的信息处理不适用。除 TapSDK 外，本应用未接入其他广告、统计、支付或推送类第三方 SDK。
+        </div>
+      </section>
+
+      <section id="s4">
+        <h2>四、设备权限调用情况</h2>
+        <p>本应用的核心游戏功能不申请存储、麦克风、相机、通讯录、相册或位置权限。若使用 TapSDK 登录、合规认证或正版验证功能，可能需要使用网络访问及网络状态相关权限。具体如下：</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>权限 / 能力</th>
+                <th>调用场景与目的</th>
+                <th>是否询问</th>
+                <th>用户可否关闭</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>网络访问、网络状态</td>
+                <td>TapSDK 登录、合规认证、正版验证及必要的运行保障</td>
+                <td>由系统按规则提示并征得同意</td>
+                <td>可在设备系统设置中关闭；关闭后相关联网或渠道功能可能无法使用</td>
+              </tr>
+              <tr>
+                <td>存储、麦克风、相机、通讯录、相册、精确定位</td>
+                <td>本应用当前版本不申请</td>
+                <td>否</td>
+                <td>不适用</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>请您理解，部分 TapSDK 能力可能由第三方 SDK 在系统允许范围内调用设备信息；如我们在后续版本中新增需要申请权限的功能，会在调用前说明用途并征得您的同意。</p>
+      </section>
+
+      <section id="s5">
+        <h2>五、我们如何使用 Cookies 及同类技术</h2>
+        <p>本应用为原生应用，不通过浏览器运行，不使用网页 Cookies、Flash Cookies、像素标签或其他跨应用追踪技术，也不会在您的设备上存储用于识别或追踪您身份的广告标识信息。</p>
+        <p>本应用仅使用设备本地存储保存游戏存档、进度与设置数据。TapSDK 可能在其功能范围内使用本地存储保存登录状态、设备标识或合规缓存，具体以 TapSDK 隐私政策为准。</p>
+        <p>您可以通过设备系统设置清除本应用数据或卸载本应用，以删除本地保存的游戏数据。</p>
+      </section>
+
+      <section id="s6">
+        <h2>六、我们如何共享、转让、公开披露您的个人信息</h2>
+        <h3>1. 共享</h3>
+        <p>我们不会出售、出租您的个人信息，也不会将您设备本地保存的游戏存档、科技进度、成就或设置数据上传或共享给任何第三方。除以下情形外，我们不会与第三方共享您的个人信息：</p>
+        <ul>
+          <li>您通过 TapTap 渠道使用登录、合规认证、实名认证或正版验证功能时，相关必要信息由 TapSDK 依据其隐私政策及您的授权处理；</li>
+          <li>TapTap 平台因提供下载、启动、账号管理或平台服务而依其规则独立处理的信息，适用 TapTap 平台隐私政策；</li>
+          <li>事先获得您的明确同意或授权；</li>
+          <li>根据法律法规、诉讼、仲裁或政府主管部门的强制性要求；</li>
+          <li>未来如涉及合并、收购、资产转让等交易且需要共享个人信息时，我们将依法告知并要求接收方继续受本政策约束。</li>
+        </ul>
+        <h3>2. 转让</h3>
+        <p>我们不会将您的个人信息转让给任何公司、组织或个人，但以下情形除外：事先获得您的明确同意；依据法律法规或强制性的行政、司法要求；在涉及合并、收购、资产转让或破产清算时，如涉及个人信息转让，我们会依法告知您并要求新的持有方继续受本政策约束。</p>
+        <h3>3. 公开披露</h3>
+        <p>除法律法规另有规定、政府主管部门强制要求或您另行明确同意外，我们不会公开披露您的个人信息。我们不会公开展示您的姓名、身份证件号码、联系方式或本地游戏存档。</p>
+        <h3>4. 例外情形</h3>
+        <p>根据相关法律法规及国家标准，在下列情形中，我们可能会共享、转让、公开披露个人信息而无需事先征得您的授权同意：与我们履行法律法规规定的义务相关的；与国家安全、国防安全直接相关的；与公共安全、公共卫生、重大公共利益直接相关的；与刑事侦查、起诉、审判和判决执行等直接相关的；出于维护个人信息主体或其他个人的生命、财产等重大合法权益但又很难得到本人授权同意的；个人信息主体或监护人自行向社会公众公开的个人信息；从合法公开披露的信息中收集个人信息的。</p>
+      </section>
+
+      <section id="s7">
+        <h2>七、我们如何保护您的个人信息</h2>
+        <p>本应用的核心游戏数据保存在您的设备本地，我们不会将其上传至服务器。我们采取合理措施维护应用运行安全和本地数据安全，防止应用被擅自篡改或本地数据遭到未经授权的访问、破坏。</p>
+        <p>尽管我们已采取合理措施，但设备丢失、系统故障、恶意软件、您自行修改系统文件或卸载应用等情形仍可能导致本地游戏数据损坏或丢失，请您妥善保管设备并自行备份重要数据。</p>
+        <p>如发生可能影响您个人信息安全的事件，我们将按照法律法规要求及时告知您事件基本情况、可能影响、处置措施和防范建议，并按要求向监管部门报告。TapSDK 服务范围内的安全事件由 TapSDK 运营方依据其隐私政策处理。</p>
+      </section>
+
+      <section id="s8">
+        <h2>八、您如何管理您的个人信息</h2>
+        <h3>1. 访问、更正与删除本地数据</h3>
+        <p>本应用不收集、不上传您的个人信息至我们的服务器。您可以在游戏内查看游戏设置与存档进度；如您希望删除本地保存的数据，可以在设备系统设置中清除本应用数据或卸载本应用。</p>
+        <h3>2. 删除结果</h3>
+        <p>清除应用数据或卸载应用后，本机保存的游戏进度、设置、成就与科技记录将被删除且无法恢复。TapSDK 相关个人信息的管理，您还可以依据 TapSDK 隐私政策向 TapSDK 运营方行使访问、更正、删除等权利。</p>
+        <h3>3. 撤回同意与权限管理</h3>
+        <p>本应用核心功能无需授予存储、麦克风、相机、通讯录、相册或位置权限。如您使用 TapSDK 相关功能并授予了网络等权限，您可在设备系统设置中管理或关闭对应权限；撤回授权后，我们将无法继续提供该权限对应的功能，但不影响撤回前基于您的授权已开展的个人信息处理。</p>
+        <h3>4. 注销账户</h3>
+        <p>本应用不提供自建账户注册与登录功能，无需注销账户。如未来版本提供账户功能，您可依照届时公布的指引申请注销。</p>
+        <h3>5. 联系我们响应请求</h3>
+        <p>如您对本政策或个人信息处理有疑问，或希望通过其他方式行使权利，可通过本政策第十节载明的方式联系我们。为保障安全，我们可能需要先验证您的身份。我们将在十五个工作日内予以回复。对于无端重复、需要过多技术手段、给他人合法权益带来风险或不切实际的请求，我们可能予以拒绝；法律法规规定的情形除外。</p>
+      </section>
+
+      <section id="s9">
+        <h2>九、我们如何处理未成年人的个人信息</h2>
+        <p>我们非常重视对未成年人个人信息的保护。根据相关法律法规，处理不满十四周岁未成年人个人信息，应当取得其父母或者其他监护人的同意，并遵循专门的个人信息处理规则；处理已满十四周岁未满十八周岁未成年人个人信息，应依法取得未成年人本人或其监护人同意。</p>
+        <p>如您为未成年人，请在您的父母或其他监护人陪同下仔细阅读本政策，并在取得监护人同意后使用本应用。若使用 TapSDK 合规认证与防沉迷功能，相关认证服务会依据国家有关网络游戏防沉迷规定处理年龄、实名状态及游戏时段、时长等信息。</p>
+        <p>如您是未成年人的监护人，请您关注未成年人是否在获得授权后使用本应用。如您对未成年人的个人信息处理有疑问，可通过本政策载明的方式与我们联系。</p>
+      </section>
+
+      <section id="s10">
+        <h2>十、本政策如何更新及如何联系我们</h2>
+        <h3>1. 本政策的更新</h3>
+        <p>我们可能会适时更新本隐私政策。更新后的政策将在本页面发布并更新“更新日期”。对于重大变更，我们会通过页面提示、应用内通知或 TapTap 渠道等显著方式通知您。未经您明确同意，我们不会削减您按照本政策所应享有的权利。</p>
+        <p>本政策所指重大变更包括但不限于：服务模式发生重大变化；个人信息共享、转让或公开披露的主要对象发生变化；您参与个人信息处理方面的权利及其行使方式发生重大变化；联系方式及投诉渠道发生变化；个人信息安全影响评估报告表明存在高风险等。</p>
+        <h3>2. 如何联系我们</h3>
+        <div class="contact">
+          <dl>
+            <dt>应用名称</dt>
+            <dd>简约防线（包名：<code>com.luoqianyu.jianyuefangxian</code>）</dd>
+            <dt>开发者 / 运营者</dt>
+            <dd>姚宏祥（个人开发者；TapTap 开发者名称：落千鱼）</dd>
+            <dt>联系地址</dt>
+            <dd>安徽省南陵县阳光小区六期</dd>
+            <dt>电子邮箱</dt>
+            <dd><a href="mailto:qq2412465508@163.com">qq2412465508@163.com</a></dd>
+            <dt>联系电话</dt>
+            <dd><a href="tel:18226758752">18226758752</a></dd>
+          </dl>
+        </div>
+        <p>一般情况下，我们将在十五个工作日内回复。如果您对我们的回复不满意，特别是认为我们的个人信息处理行为损害了您的合法权益，您还可以向网信、电信、公安及市场监管等监管部门投诉或举报，或向有管辖权的人民法院提起诉讼。</p>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>《简约防线》隐私政策 · 更新日期：2026年12月17日 · 生效日期：2026年12月17日</p>
+  </footer>
+</body>
+</html>
